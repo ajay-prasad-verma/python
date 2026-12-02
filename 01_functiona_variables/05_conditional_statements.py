@@ -1,0 +1,52 @@
+age = int(input("How old are you? "))
+
+if age > 17:
+    print("You are of age!")
+    print("Here's a copy of GTA6 for you.")
+
+print("Next customer, please!")
+
+
+#=============================================
+
+name = input("Please tell me your name: ")
+
+if name != 'Jerry':
+    soup = int(input("How many portions of soup? "))
+    print("The total cost is", 5.90 * soup)
+    
+print("Next please!")
+
+
+#==============Boolean values and Boolean expressions======================
+
+a = 3
+condition = a < 5
+print(condition)
+if condition:
+    print("a is less than 5")
+
+
+
+# =================================
+
+from math import sqrt
+
+print(sqrt(9))
+
+# ax²+bx+c = 0
+
+"""
+Quadratic equation formula
+x = (-b ± sqrt(b²-4ac))/(2a).
+"""
+
+a = int(input("Value of a: "))
+b = int(input("Value of b: "))
+c = int(input("Value of c: "))
+
+positive = (-b + sqrt(b*b - 4 * a * c))/(2 * a)
+
+negative = (-b - sqrt(b*b - 4 * a * c))/(2 * a)
+
+print(f"The roots are {positive} and {negative}")
