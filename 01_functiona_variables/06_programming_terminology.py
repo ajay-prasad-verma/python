@@ -35,3 +35,28 @@ print("before trim",len(word)) #length of the string
 length = len(word.strip())
 
 print("After trim", length)
+
+# =========================================
+
+word = "hello world"
+
+print(word.title())  # capitalize the first character of each word
+
+# =======================================================
+name = "Ajay Prasad Verma"
+
+first, middle, last = name.split(" ")
+
+print("first name",first)
+print("middle name",middle)
+print("last name",last)
+
+# same like Javascript split return array (in python call list)
+
+parts = name.split(" ")
+
+print(parts[1])
+
+name = "-".join(parts)  # join happen like this in python
+
+print("name", name)

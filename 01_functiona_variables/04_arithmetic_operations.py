@@ -21,7 +21,8 @@ x = 3
 y = 2
 
 print(f"/ operator {x/y}")
-print(f"// operator {x//y}")  # remainder
+print(f"// operator {x//y}")  # Bhagfal (Quotient) — round down (floor).
+print(f"% operator {x%y} ")   # Sheshfal (Remainder) — division ke baad bacha hua number.
 
 
 input_str = input("Which year were you born? ")
@@ -39,3 +40,6 @@ height = height / 100
 bmi = weight / height ** 2
 
 print(f"The BMI is {bmi}")
+print(f"The BMI is {bmi:.2f}")  # f"{number:.nf}",  n = any number
+print(f"The BMI is {round(bmi, 3)}")  # round 
+print(f"The BMI is {round(bmi)}")  # round 
