@@ -24,6 +24,21 @@ print("=========================")
 for _ in range(3):
     print("Hello")  # if you dont want to use i
 
+print("===========================")
+# range(start, stop)
+
+for i in range(2, 6):  
+    print(i)
+    
+print("===========================")
+# range(start, stop, step)
+
+for i in range(2, 10, 2):
+    print(i)
+ 
+ for i in range(5, 0, -1):
+    print(i)
+
 print("==========================")
 
 print("Awesome\n" * 3 , end = "")
