@@ -66,3 +66,18 @@ positive = (-b + sqrt(b*b - 4 * a * c))/(2 * a)
 negative = (-b - sqrt(b*b - 4 * a * c))/(2 * a)
 
 print(f"The roots are {positive} and {negative}")
+
+
+# ======================
+
+def is_even(x):
+    if x % 2 == 0:
+        return True;
+    else:
+        return False;
+
+
+# shoter version
+
+def is_even(x):
+    return True if x % 2 == 0 else False   # same like js ternery operator
