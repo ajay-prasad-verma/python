@@ -1,6 +1,9 @@
 #Variables are needed for various purposes in programming. You can use variables to store any 
 #information that will be needed later in the program's execution.
 
+x = None
+print(x)  # None
+
 name = input("What is your name? ")
 
 print("Hi, " + name) 
