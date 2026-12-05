@@ -81,3 +81,15 @@ def is_even(x):
 
 def is_even(x):
     return True if x % 2 == 0 else False   # same like js ternery operator
+
+
+user = None
+
+print(user)  # None
+print(user is None)  # True
+
+
+x = float('nan')
+
+print(x)  # nan
+print(x == x)
