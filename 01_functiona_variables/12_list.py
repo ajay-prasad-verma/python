@@ -31,4 +31,18 @@ for i in range(len(students)):
     print("Rank",i, students[i])
 
 
+# Destructuring
+
 house = ["Noida", "Ranchi", "Noida", "Delhi"]
+
+
+a, b, *rest = house;
+
+print(a,b,rest)
+
+# Spread operator
+
+arr1 = [1,2,3]
+arr2 = [*arr1, 10.11, 12]
+
+print(arr2)

@@ -29,3 +29,24 @@ users = [
 
 for user in users:
     print(user["name"], user["age"], sep=", ")
+
+print("---------------------------------")
+
+product = {
+    "name":"MacOS",
+    "ram":"8GB",
+    "size":"13 inches",
+    "model":"M5"
+}
+
+product["company"] = "Apple"
+
+del product["size"]
+
+name, model, *_ = product.values();
+
+name, model, *rest = product.values();
+
+print(name)
+print(rest)
+print(product)

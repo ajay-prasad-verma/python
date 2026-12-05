@@ -26,3 +26,10 @@ def square(n):
     return n**2   # also can do pow(n, 2)
 
 main()
+
+# ===============================
+
+def sum_numbers(*numbers):
+    print(numbers)
+
+sum_numbers(10, 20, 30)
