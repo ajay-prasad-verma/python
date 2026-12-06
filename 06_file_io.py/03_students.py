@@ -1,5 +1,10 @@
 
-name = input("What's your name,house? ")
+import csv
+
+name = input("What's your name? ")
+home = input("Where's your home? ")
 
 with open("students.csv", 'a') as file:
-    file.write(f"{name}\n")
+    writer = csv.writer(file)
+    writer.writerow([name, home])
+
