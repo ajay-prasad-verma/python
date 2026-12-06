@@ -34,6 +34,10 @@ print("before trim",len(word)) #length of the string
 
 length = len(word.strip())
 
+print(word.strip())   # "Hello"
+print(word.lstrip())  # "Hello   "
+print(word.rstrip())  # "   Hello"
+
 print("After trim", length)
 
 # =========================================

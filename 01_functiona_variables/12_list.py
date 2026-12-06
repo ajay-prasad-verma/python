@@ -46,3 +46,20 @@ arr1 = [1,2,3]
 arr2 = [*arr1, 10.11, 12]
 
 print(arr2)
+
+
+
+print("---------------------")
+
+names = []
+
+for _ in range(3):
+    name = input("What's your name? ")
+    names.append(name)
+
+
+for name in sorted(names):
+    print(name)
+
+for name in sorted(names, reverse=True):
+    print(name)
