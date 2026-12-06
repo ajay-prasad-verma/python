@@ -33,3 +33,11 @@ def sum_numbers(*numbers):
     print(numbers)
 
 sum_numbers(10, 20, 30)
+
+# ================
+
+def returnTwoValue():
+    return "Ajay", 1
+
+
+print(returnTwoValue()) # ('Ajay', 1)  Tuple
