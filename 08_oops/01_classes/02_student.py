@@ -59,6 +59,6 @@ def get_student():
     student = Student(name, house)
     return student
 
-
-main()
+if __name__ == "__main__":
+    main()
 
