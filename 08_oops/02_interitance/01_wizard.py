@@ -9,7 +9,7 @@ class Wizard:
 class Student(Wizard):
 
     def __init__(self, name, house):
-        super().__init__(name)
+        super().__init__(name)  # super().__init__(name, age)7
         self.house = house
 
 
